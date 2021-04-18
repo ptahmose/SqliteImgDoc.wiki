@@ -11,4 +11,15 @@ The database contains the following tables:
 
 ## The TILESINFO table
 
+The following shows the mandatory columns:
 [[/images/TILESINFO-table.PNG]]
+
+| column  | denotation | type |
+| ------ | -- | -- |
+| TilePosX | The x-coordinate of the top-left corner of the tile (in pixel coordinate system). | DOUBLE|
+| TilePosY | The y-coordinate of the top-left corner of the tile (in pixel coordinate system). | DOUBLE|
+| TilePosWidth | The logical width of the tile (in pixel coordinate system). | DOUBLE|
+| TilePosHeight | The logical height of the tile (in pixel coordinate system). | DOUBLE|
+| PyramidLevel | The pyramid level of the tile. | INTEGER(1)|
+| TileDataId | The id of the corresponding row in the TILESDATA table. | INTEGER(8)|
+| Dim_? | The coordinates of the tile for the various dimensions | INTEGER(4) |
