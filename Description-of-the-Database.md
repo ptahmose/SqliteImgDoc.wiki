@@ -1,3 +1,3 @@
 The database contains the following tables:
 
-[[/images/wiki/databasetables.PNG]]
+[[images/wiki/databasetables.PNG]]
