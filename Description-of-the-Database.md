@@ -26,4 +26,4 @@ The following shows the mandatory columns:
 
 ## The TILESDATA table
 
-[[/images/TILESDATA-table.PNG]]
+[[/images/TILESDATA_table.PNG]]
