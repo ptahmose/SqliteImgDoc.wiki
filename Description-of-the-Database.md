@@ -33,4 +33,4 @@ The following shows the mandatory columns:
 | Pixelwidth | Width of the bitmap in pixels | INTEGER(4) |
 | Pixelheight | Height of the bitmap in pixels | INTEGER(4) |
 | Pixeltype |  <ul><li>1 &#8594; Gray8</li><li>2 &#8594; BGR24</li><li>3 &#8594; GRAY16</li><li>4 &#8594; BGR48</li><li>5 &#8594; GRAYFLT32</li></ul> | INTEGER(1) |
-| Datatype | The representation of the bitmap. The following values are defined:<br/><ul><li>1 &#8594; uncompressed bitmap</li></ul> | INTEGER(4)|
+| Datatype | The representation of the bitmap. The following values are defined:<br/><ul><li>1 &#8594; uncompressed bitmap</li><li>2 &#8594; JPGXR compressed bitmap</li><li>32 &#8594; uncompressed brick</li></ul> | INTEGER(4)|
