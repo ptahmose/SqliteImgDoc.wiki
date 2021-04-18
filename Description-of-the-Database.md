@@ -23,3 +23,7 @@ The following shows the mandatory columns:
 | PyramidLevel | The pyramid level of the tile. | INTEGER(1)|
 | TileDataId | The id of the corresponding row in the TILESDATA table. | INTEGER(8)|
 | Dim_? | The coordinates of the tile for the various dimensions | INTEGER(4) |
+
+## The TILESDATA table
+
+[[/images/TILESDATA-table.PNG]]
