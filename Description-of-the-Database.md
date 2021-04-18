@@ -8,3 +8,7 @@ The database contains the following tables:
 | TILESINFO | In this table we find the descriptions of all tiles which make up the document. The name of this table is given in the 'SqliteImgDoc_Master'-table.|
 | TILESDATA | This table contains the bitmap data making up the tiles. The name of this table is given in the 'SqliteImgDoc_Master'-table.|
 | TILESPATIAL_index | A virtual table required for the [spatial index](https://sqlite.org/rtree.html), containing the bounding boxes of the items (or tiles). The name of this table is given in the 'SqliteImgDoc_Master'-table.|
+
+## The TILESINFO table
+
+[[/images/TILESINFO-table.PNG]]
