@@ -9,6 +9,10 @@ The database contains the following tables:
 | TILESDATA | This table contains the bitmap data making up the tiles. The name of this table is given in the 'SqliteImgDoc_Master'-table.|
 | TILESPATIAL_index | A virtual table required for the [spatial index](https://sqlite.org/rtree.html), containing the bounding boxes of the items (or tiles). The name of this table is given in the 'SqliteImgDoc_Master'-table.|
 
+## The SqliteImgDoc_Master table
+
+[[/images/MASTER_table.PNG]]
+
 ## The TILESINFO table
 
 The following shows the mandatory columns:
