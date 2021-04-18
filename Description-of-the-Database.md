@@ -32,4 +32,4 @@ The following shows the mandatory columns:
 | ------ | -- | -- |
 | Pixelwidth | Width of the bitmap in pixels | INTEGER(4) |
 | Pixelheight | Height of the bitmap in pixels | INTEGER(4) |
-| Pixeltype |  <ul><li>1 &#8594; Gray8</li><li>2 -> BGR24</li></ul> | INTEGER(1) |
+| Pixeltype |  <ul><li>1 &#8594; Gray8</li><li>2 &#8594; BGR24</li><li>3 &#8594; GRAY16</li><li>4 &#8594; BGR48</li><li>5 &#8594; GRAYFLT32</li></ul> | INTEGER(1) |
