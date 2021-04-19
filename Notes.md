@@ -10,4 +10,9 @@ convert CZI to Sqlite-Image-Doc:
 `CREATE INDEX idx_C ON [Examples].[TILESINFO] (Dim_C)`
 
 
+` SELECT id FROM TILESPATIAL_index`
+ `WHERE minX>=50000 AND maxX<=60000`
+   `AND minY>=30000  AND maxY<=40000`
+
+
 
