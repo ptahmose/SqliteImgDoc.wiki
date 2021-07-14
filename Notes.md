@@ -43,6 +43,8 @@ WHERE  no <> 1000
 ```
 (runtime: 400ms)
 
+[[/images/find_missing_T-sample.PNG]]
+
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=T\\in\\{0%20...%20999\\}
 [f2]: http://chart.apis.google.com/chart?cht=tx&chl=Z\\in\\{0...499,%20501...999\\}
