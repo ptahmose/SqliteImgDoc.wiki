@@ -15,8 +15,10 @@ convert CZI to Sqlite-Image-Doc:
    `AND minY>=30000  AND maxY<=40000`
 
 
+***
+
 
 Assuming a database with 1,000,000 -1 tiles, where ![f1]
 
 
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl=E_k=mc^2-m_0c^2
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=T\\in
