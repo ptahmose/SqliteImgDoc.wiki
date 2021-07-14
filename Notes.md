@@ -26,7 +26,7 @@ FROM TILESINFO
 GROUP BY Dim_T)
 SELECT *`
 FROM tcount
-WHERE  no <> 1000
+WHERE  no <> 1000`
 
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=T\\in\\{0%20...%20999\\}
