@@ -29,6 +29,19 @@ SELECT *`
 FROM tcount
 WHERE  no <> 1000
 ```
+(runtime: 100ms)
+
+Above does not guarantee uniqueness of the Z's - may or not be necessary (depending on whether this would be allowed). This statement would
+
+```SQL
+WITH tcount(tIndex,no) AS (SELECT Dim_T,COUNT(DISTINCT Dim_Z) no_of_distinct_Ts
+FROM TILESINFO
+GROUP BY Dim_T)
+SELECT *
+FROM tcount
+WHERE  no <> 1000   
+```
+(runtime: 400ms)
 
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=T\\in\\{0%20...%20999\\}
