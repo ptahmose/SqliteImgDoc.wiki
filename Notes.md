@@ -21,12 +21,14 @@ convert CZI to Sqlite-Image-Doc:
 Assuming a database with 1,000,000 - 1 tiles, where ![f1] and ![f2].
 Here is a query to find T's for which there are NOT exactly 1000 tiles with different Z.
 
-`WITH tcount(tIndex,no) AS (SELECT Dim_T,COUNT(*) no_of_distinct_Ts
+```SQL
+WITH tcount(tIndex,no) AS (SELECT Dim_T,COUNT(*) no_of_distinct_Ts
 FROM TILESINFO
 GROUP BY Dim_T)
 SELECT *`
 FROM tcount
-WHERE  no <> 1000`
+WHERE  no <> 1000
+```
 
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=T\\in\\{0%20...%20999\\}
